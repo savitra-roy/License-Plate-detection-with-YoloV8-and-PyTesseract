@@ -41,7 +41,7 @@ The project follows these key steps:
 
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
+    git clone (https://github.com/savitra-roy/License-Plate-detection-with-YoloV8-and-PyTesseract.git)
     ```
 2.  **Install the required libraries**:
     ```bash
@@ -57,13 +57,13 @@ The trained model demonstrates high accuracy in detecting license plates. After 
 -   **mAP@0.5 (IoU threshold of 0.5):** 0.945
 -   **mAP@0.5-0.95 (average over IoU thresholds from 0.5 to 0.95):** 0.77
 
-Below is a plot of the mAP during training. **(Note: Replace this with your actual plot)**
+Below is a plot of the mAP during training.
 
-![mAP Curve](https://placehold.co/600x400/2d3748/ffffff?text=mAP+Curve+Plot)
+![mAP Curve](https://raw.githubusercontent.com/savitra-roy/License-Plate-detection-with-YoloV8-and-PyTesseract/main/map.png)
 
-Here is an example of a prediction on a test image. **(Note: Replace this with your actual prediction image)**
+Here is an example of a prediction on a test image.
 
-!(https://github.com/savitra-roy/License-Plate-detection-with-YoloV8-and-PyTesseract/blob/main/prediction.png)
+![Prediction Example](https://raw.githubusercontent.com/savitra-roy/License-Plate-detection-with-YoloV8-and-PyTesseract/main/prediction.png)
 
 ## Conclusion
 
