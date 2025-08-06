@@ -63,7 +63,7 @@ Below is a plot of the mAP during training. **(Note: Replace this with your actu
 
 Here is an example of a prediction on a test image. **(Note: Replace this with your actual prediction image)**
 
-![Prediction Example](https://placehold.co/600x400/4a5568/ffffff?text=Car+with+Detected+License+Plate)
+!(https://github.com/savitra-roy/License-Plate-detection-with-YoloV8-and-PyTesseract/blob/main/prediction.png)
 
 ## Conclusion
 
